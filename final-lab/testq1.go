@@ -27,7 +27,7 @@ func main() {
 	fmt.Println("\nBook 2:", book2.Title)
 	fmt.Println("Total Value:", book2.TotalValue())
 // Apply 10% discount on first book
-	book1.ApplyDiscount(10)
+	book1.ApplyDiscount(5)
 
 	fmt.Println("\nAfter 10% Discount:")
 	fmt.Println("New Price:", book1.Price)
